@@ -1,0 +1,67 @@
+# Environment files and secrets
+.env*
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Tests
+tests/
+.coverage
+.pytest_cache/
+htmlcov/
+coverage.xml
+.tox/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv-ci/
+venv/
+ENV/
+env/
+
+# Logs
+*.log
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Type checker
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Documentation
+*.md
+docs/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+.DS_Store
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker configuration files
+Dockerfile*
+.dockerignore
