@@ -1,0 +1,14 @@
+{
+  "check_time": "2026-10-14 10:14:23",
+  "results": [
+    {
+      "time": "2026-10-14 10:14:23",
+      "target": "Working endpoint",
+      "url": "https://example.com/",
+      "status": "OK",
+      "response_time": 0.115,
+      "failure_type": null,
+      "details": "HTTP 200"
+    }
+  ]
+}
